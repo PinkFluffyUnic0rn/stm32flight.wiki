@@ -1,3 +1,6 @@
+Project structure
+=============
+
 * `pcb` -- the directory containing schematics for the flight
 controller and BEC:
     * `conponentvalues.txt` -- values and types for components on
