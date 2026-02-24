@@ -63,20 +63,21 @@ Project structure
 * [`Doxyfile`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/Doxyfile) -- Doxygen configuration.
 * [`Makefile`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/Makefile) -- makefile for STM32 code.
 
-* `uavconf` -- configuration tool that works through wi-fi AP created by flight controller using UDP protocol.
-    * `term` -- terminal configuration tool.
-        * `main.c` -- terminal tool source file.
-        * `Makefile -- makefile for terminal tool.
-    * `gui` -- gui configuration tool:
-        * `main.cpp` -- entry point for GUI configuration tool.
-        * `mainwidget.cpp` -- implementation for Qt5 related functions.
-        * `mainwidget.h` -- headers for Qt5 related functions.
-        * `uavconf.c` and `uavconf.h` -- API for UDP interaction with UAV.
-    * `api` -- API for work with UAV configuration commands.
-        * `uavconf.c` and `uavconf.h` -- UAV commands API.
-    * `uavconf_droid` -- project for andriod gui compilation.
-    * `plots` -- scripts for flight log processing.
-    * `values_4s_accro.txt` -- settings values for quadcopter with 4s battery optimized for accromode.
-    * `values_4s_acc.txt` -- settings values for quadcopter with 4s battery optimized for attitude stabilization mode.
-    * `values_4s_accro.txt` -- settings values for quadcopter with 2s battery optimized for accromode.
-    * `values_4s_acc.txt` -- settings values for quadcopter with 2s battery optimized for attitude stabilization mode.
+* [`uavconf`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/uavconf) -- configuration tool that works through wi-fi AP created by flight controller using UDP protocol.
+    * [`term`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/uavconf/term) -- terminal configuration tool.
+        * [`main.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/term/main.c) -- terminal tool source file.
+        * [`Makefile](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/term/Makefile) -- makefile for terminal tool.
+    * [`gui`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/uavconf/gui) -- gui configuration tool:
+        * [`main.cpp`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/gui/main.cpp) -- entry point for GUI configuration tool.
+        * [`mainwidget.cpp`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/gui/mainwidget.cpp) -- implementation for Qt5 related functions.
+        * [`mainwidget.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/gui/mainwidget.h) -- headers for Qt5 related functions.
+        * [`uavconf.c`]() and [`uavconf.h`]() -- API for UDP interaction with UAV.
+        * [`uavconf_gui.pro`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/gui/uavconf_gui.pro) -- QT5 project for GUI tool.
+    * [`api`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/uavconf/api) -- API for work with UAV configuration commands.
+        * [`uavconf.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/api/uavconf.c) and [`uavconf.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/api/uavconf.h) -- UAV commands API.
+    * [`uavconf_droid`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/uavconf/uavconf_droid) -- project for andriod gui compilation.
+    * [`plots`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/uavconf/plots) -- scripts for flight log processing.
+    * [`values_4s_accro.txt`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/values_4s_accro.txt) -- settings values for quadcopter with 4s battery optimized for accromode.
+    * [`values_4s_acc.txt`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/values_4s_acc.txt) -- settings values for quadcopter with 4s battery optimized for attitude stabilization mode.
+    * [`values_2s_accro.txt`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/values_2s_accro.txt) -- settings values for quadcopter with 2s battery optimized for accromode.
+    * [`values_2s_acc.txt`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/values_2s_acc.txt) -- settings values for quadcopter with 2s battery optimized for attitude stabilization mode.
