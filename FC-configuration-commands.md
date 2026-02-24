@@ -1,18 +1,12 @@
 FC configuration commands
 =============
 
-Debug and configuration is performed through AP named `copter` created
-by this UAV. Listed commands should be sent using UDP/IP to address
-`192.168.3.1`.
+Debug and configuration is performed through AP named `copter` created by this UAV. Listed commands should be sent using UDP/IP to address `192.168.3.1`.
 
  * `r` -- turn off motors
- * `c [altitude]` -- recalibrate and set altitude reference value.
- * `calib mag (on|off)` -- enter/escape magnetometer calibration mode
- * `flash (write|read) {N}` -- write/read settings into/from MCU's
- internal flash slot '{N}'.
+ * `flash (write|read) {N}` -- write/read settings into/from MCU's internal flash slot '{N}'.
  * `system esp (flash|run)` -- set onboard wi-fi chip to flash/run mode.
- * `info (mpu | qmc | hp | | dev | values | pid | gnss | ctrl | filter)`
--- get various values and infomation:
+ * `info (mpu | qmc | hp | | dev | values | pid | gnss | ctrl | filter)` -- get various values and infomation:
     * `mpu` -- ICM-42688-P IMU data.
     * `qmc` -- QMC5883L magnetometer data.
     * `dev` -- all devices status.
@@ -21,19 +15,14 @@ by this UAV. Listed commands should be sent using UDP/IP to address
     * `gnss` -- M10 GNSS data.
     * `ctrl` -- eLRS remote configuration values.
     * `filter` -- complimentary and LPF filters configuration values.
- * `log set {l}` -- set log length to `{l}` records and if `{l}` greater
-than `0` start logging. If `{l}` is `0`, stop logging.
- * `log rget {b} {e}` -- get log records whose number starts from `{b}`
-and end with `{e} - 1`.
- * `log bget {n1}...{nN}` -- get batch of log records with numbers
-`{n1}...{nN}`.
+ * `log set {l}` -- set log length to `{l}` records and if `{l}` greater than `0` start logging. If `{l}` is `0`, stop logging.
+ * `log rget {b} {e}` -- get log records whose number starts from `{b}` and end with `{e} - 1`.
+ * `log bget {n1}...{nN}` -- get batch of log records with numbers `{n1}...{nN}`.
  * `log freq {val}` -- set log frequency.
  * `log record size {val}` -- set log record size.
  * `log {N} {name}` -- set '{N}'-th log field to value named '{name}'.
- * `pid (tilt|yaw) mode (single/double)` -- switch to single/double PID
-loop mode for tilt/yaw.
- * `pid (tilt|stilt|yaw|syaw|throttle/climbrate/altitude) (p|i|d) {val}`
--- set PID controller values:
+ * `pid (tilt|yaw) mode (single/double)` -- switch to single/double PID loop mode for tilt/yaw.
+ * `pid (tilt|stilt|yaw|syaw|throttle/climbrate/altitude) (p|i|d) {val}` -- set PID controller values:
     * `tilt` -- tilt PID controler P/I/D value.
     * `stilt` -- pitch/roll rotation speed PID controller P/I/D value.
     * `yaw` -- yaw PID controller P/I/D value.
@@ -41,34 +30,22 @@ loop mode for tilt/yaw.
     * `throttle` -- acceleration PID controller P/I/D value.
     * `climbrate` -- climb speed PID controller P/I/D value.
     * `altitude` -- altitude PID controller P/I/D value.
- * `compl (attitude/yaw/climbrate/altitude) {val}` -- set complimentary
-filters time constants:
-    * `attitude` -- filter that mixing accelerometer and gyroscope data
-to get pitch/roll value.
-    * `yaw` -- filter that mixing gyroscope and magnetometer data to get
-yaw value.
-    * `climb rate` -- filter that mixing acceleromter interated data and
-barometer data to get climb speed value.
-    * `altitude` -- filter that mixing climb rate value and barometer
-data to get altitude value.
- * `lpf (gyro/accel/d/climb) {val}` -- set low-pass filter's time
-constant for gyroscope/accelerometer/d/vertical acceleration.
+ * `compl (attitude/yaw/climbrate/altitude) {val}` -- set complimentary filters time constants:
+    * `attitude` -- filter that mixing accelerometer and gyroscope data to get pitch/roll value.
+    * `yaw` -- filter that mixing gyroscope and magnetometer data to get yaw value.
+    * `climb rate` -- filter that mixing acceleromter interated data and barometer data to get climb speed value.
+    * `altitude` -- filter that mixing climb rate value and barometer data to get altitude value.
+ * `lpf (gyro/accel/d/climb) {val}` -- set low-pass filter's time constant for gyroscope/accelerometer/d/vertical acceleration.
  * `adj (rollthrust/pitchthrust) {val}` -- adjust motors thrust.
- * `adj (roll|pitch|yaw) {val}` -- set offset for roll/pitch/yaw
-(only for dual PID loop mode).
+ * `adj (roll|pitch|yaw) {val}` -- set offset for roll/pitch/yaw (only for dual PID loop mode).
  * `adj acc (x|y|z) {val}` -- set x/y/z offset for acceleromter
  * `adj gyro (x|y|z) {val}` -- set x/y/z offset for gyroscope
- * `adj mag (x0|y0|z0|xscale|yscale|zscale|decl) {val}` -- set x/y/z
-offset, x/y/z scale or magnetic declination for magnetometer 
- * `adj curr (offset|scale) {val}` -- set current meter offset/scale
-value.
+ * `adj mag (x0|y0|z0|xscale|yscale|zscale|decl) {val}` -- set x/y/z offset, x/y/z scale or magnetic declination for magnetometer 
+ * `adj curr (offset|scale) {val}` -- set current meter offset/scale value.
  * `adj althold hover {val}` -- set hover throttle.
- * `ctrl (roll|pitch) {val}` -- set maximum roll/pitch tilt value
-in radians.
- * `ctrl (sroll|spitch) {val}` -- set roll/pitch rotation speed in for
-single loop mode in radians.
- * `ctrl (syaw|yaw) {val}` -- set yaw rotation speed for single/double
-loop mode in radians.
+ * `ctrl (roll|pitch) {val}` -- set maximum roll/pitch tilt value in radians.
+ * `ctrl (sroll|spitch) {val}` -- set roll/pitch rotation speed in for single loop mode in radians.
+ * `ctrl (syaw|yaw) {val}` -- set yaw rotation speed for single/double loop mode in radians.
  * `ctrl accel {val}` -- set maximum acceleration for throttle loop.
  * `ctrl climbrate {val}` -- set maximum climb rate in m/s.
  * `ctrl altmax {val}` -- set maximum altitude in meters.
