@@ -23,8 +23,6 @@ Debug and configuration is performed through AP named `copter` created by this U
     * `filter` -- complimentary and LPF filters configuration values.
     * `irc` -- IRC device data.
 
-## Settings
-
  * `log set {l}` -- set log length to `{l}` records and if `{l}` greater than `0` start logging. If `{l}` is `0`, stop logging.
  * `log rget {b} {e}` -- get log records whose number starts from `{b}` and end with `{e} - 1`.
  * `log bget {n1}...{nN}` -- get batch of log records with numbers `{n1}...{nN}`.
@@ -33,6 +31,8 @@ Debug and configuration is performed through AP named `copter` created by this U
  * `motor (lt|lb|rb|rt) s` -- save left-top/left-bottom/right-bottom/right-top motor direction.
 
  * `apply [irc|dsp|log] -- apply IRC/DSP/log related settings set by `set` commands. If argument passed, all settings applied.
+
+## Settings
 
  * `log freq {val}` -- set log frequency.
  * `log record size {val}` -- set log record size.
