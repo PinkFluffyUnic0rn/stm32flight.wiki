@@ -64,10 +64,20 @@ Project structure
 * `Doxyfile` -- Doxygen configuration.
 * `Makefile` -- makefile for STM32 code.
 
-* `uavconf/uavconf.c` -- configuration tool that works through wi-fi AP created by flight controller using UDP protocol.
-* `uavconf_gui` -- gui configuration tool:
-    * `main.cpp` -- entry point for GUI configuration tool.
-    * `mainwidget.cpp` -- implementation for Qt5 related functions.
-    * `mainwidget.h` -- headers for Qt5 related functions.
-    * `uavconf.c` and `uavconf.h` -- API for UDP interaction with UAV.
-* `uavconf_droid` -- project for andriod gui compilation.
+* `uavconf` -- configuration tool that works through wi-fi AP created by flight controller using UDP protocol.
+    * `term` -- terminal configuration tool.
+        * `main.c` -- terminal tool source file.
+        * `Makefile -- makefile for terminal tool.
+    * `gui` -- gui configuration tool:
+        * `main.cpp` -- entry point for GUI configuration tool.
+        * `mainwidget.cpp` -- implementation for Qt5 related functions.
+        * `mainwidget.h` -- headers for Qt5 related functions.
+        * `uavconf.c` and `uavconf.h` -- API for UDP interaction with UAV.
+    * `api` -- API for work with UAV configuration commands.
+        * `uavconf.c` and `uavconf.h` -- UAV commands API.
+    * `uavconf_droid` -- project for andriod gui compilation.
+    * `plots` -- scripts for flight log processing.
+    * `values_4s_accro.txt` -- settings values for quadcopter with 4s battery optimized for accromode.
+    * `values_4s_acc.txt` -- settings values for quadcopter with 4s battery optimized for attitude stabilization mode.
+    * `values_4s_accro.txt` -- settings values for quadcopter with 2s battery optimized for accromode.
+    * `values_4s_acc.txt` -- settings values for quadcopter with 2s battery optimized for attitude stabilization mode.
