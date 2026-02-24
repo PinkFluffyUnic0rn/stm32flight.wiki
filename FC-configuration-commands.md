@@ -34,6 +34,8 @@ Debug and configuration is performed through AP named `copter` created by this U
 
 ## Settings
 
+Setting are values that can be set and got by `set` and `get` commands. Command below should come after `set` word to set corresponding value or after `get` word to get this value. 
+
  * `pid (tilt|yaw) mode (single/double)` -- switch to single/double PID loop mode for tilt/yaw.
  * `pid (tilt|stilt|yaw|syaw|throttle/climbrate/altitude) (p|i|d) {val}` -- set PID controller values:
     * `tilt` -- tilt PID controler P/I/D value.
