@@ -33,10 +33,10 @@ Project structure
 * [`additional`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/additional) -- additional files
     * [`frame.dxf`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/additional/frame.dxf) -- quadcopter frame outline.
 
-* (`devices`)[https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/devices] -- drivers for devices used by the flight controller:
+* [`devices`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/devices) -- drivers for devices used by the flight controller:
     * [`device.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/device.h) -- main interface for a character device. Used by almost all devices in devices directory.
     * [`uartconf.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/uartconf.c) and [`uartconf.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/uartconf.h) -- driver that receives and sends data through one of UART's used for configuration and debugging.
-    * [`bmp280.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/bmp280.c) and [`bmp280.h`][(](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/bmp280.h)) -- driver for a bmp280 barometer (currenty unused).
+    * [`bmp280.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/bmp280.c) and [`bmp280.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/bmp280.h) -- driver for a bmp280 barometer (currenty unused).
     * [`crsf.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/crsf.c) and [`crsf.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/crsf.h) -- driver for the CRSF protocol used by a ERLS receiver to interract with the main MCU through UART.
     * [`esp8266.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/esp8266.c) and [`esp8266.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/esp8266.h) -- driver used to exchange data with esp8285 through SPI.
     * [`hmc5883l.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/hmc5883l.c) and [`hmc5883l.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/hmc5883l.h) -- driver for an HMC5883L magnetometer (currently unused).
