@@ -4,20 +4,32 @@ FC configuration commands
 Debug and configuration is performed through AP named `copter` created by this UAV. Listed commands should be sent using UDP/IP to address `192.168.3.1`.
 
  * `r` -- turn off motors
+
  * `flash (write|read) {N}` -- write/read settings into/from MCU's internal flash slot '{N}'.
- * `system esp (flash|run)` -- set onboard wi-fi chip to flash/run mode.
+
+ * `system esp (flash|run)` -- set onboard Wi-Fi chip to programming/run mode.
+ 
  * `info (mpu | qmc | hp | | dev | values | pid | gnss | ctrl | filter)` -- get various values and infomation:
-    * `mpu` -- ICM-42688-P IMU data.
-    * `qmc` -- QMC5883L magnetometer data.
+    * `imu` -- IMU data.
+    * `mag` -- magnetometer data.
+    * `baro` -- barometer data.
     * `dev` -- all devices status.
     * `values` -- configuration values.
     * `pid` -- PID values.
-    * `gnss` -- M10 GNSS data.
+    * `gnss` -- GNSS data.
     * `ctrl` -- eLRS remote configuration values.
     * `filter` -- complimentary and LPF filters configuration values.
+    * `irc` -- IRC device data.
+
  * `log set {l}` -- set log length to `{l}` records and if `{l}` greater than `0` start logging. If `{l}` is `0`, stop logging.
  * `log rget {b} {e}` -- get log records whose number starts from `{b}` and end with `{e} - 1`.
  * `log bget {n1}...{nN}` -- get batch of log records with numbers `{n1}...{nN}`.
+
+ * `motor (lt|lb|rb|rt) (r|d)` -- set left-top/left-bottom/right-bottom/right-top motor direction to reverse/direct.
+ * `motor (lt|lb|rb|rt) s` -- save left-top/left-bottom/right-bottom/right-top motor direction.
+
+ * `apply [irc|dsp|log] -- apply IRC/DSP/log related settings set by `set` commands. If argument passed, all settings applied.
+
  * `log freq {val}` -- set log frequency.
  * `log record size {val}` -- set log record size.
  * `log {N} {name}` -- set '{N}'-th log field to value named '{name}'.
