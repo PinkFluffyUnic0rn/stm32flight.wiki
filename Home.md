@@ -1,3 +1,5 @@
 Welcome to the stm32flight wiki!
 
-[project structure](https://github.com/PinkFluffyUnic0rn/stm32flight/wiki/Project-structure)
+[Project structure](https://github.com/PinkFluffyUnic0rn/stm32flight/wiki/Project-structure)
+
+[Configuration commands and settings](https://github.com/PinkFluffyUnic0rn/stm32flight/wiki/FC-configuration-commands)
