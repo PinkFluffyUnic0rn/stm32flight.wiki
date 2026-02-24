@@ -41,14 +41,14 @@ Project structure
     * [`esp8266.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/esp8266.c) and [`esp8266.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/esp8266.h) -- driver used to exchange data with esp8285 through SPI.
     * [`hmc5883l.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/hmc5883l.c) and [`hmc5883l.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/hmc5883l.h) -- driver for an HMC5883L magnetometer (currently unused).
     * [`hp206c.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/hp206c.c) and  [`hp206c.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/hp206c.h) -- driver for a HP206C barometer.
-    * [`dps368.c`]() and  [`dps368.h`]() -- driver for a DPS368 barometer.
-    * [`mpu6500.c`]() and [`mpu6500.h`]() -- I2C driver for mpu6050 and mpu6500 IMUs (accelerometer + gyroscope).
-    * [`qmc5883l.c`]() and [`qmc5883l.h`]() -- driver for an QMC5883L magnetometer.
-    * [`icm42688.c`]() and [icm42688.h`]() -- driver for an icm42688 IMU (accelerometer + gyroscope).
-    * [`m10.c`]() and [`m10.h`]() -- driver for a M10 GNSS module.
-    * [`w25.c`]() and [`w25.h`]() -- driver for a w25q SPI flash.
-    * [`irc.c`]() and [`irc.h`]() -- driver for an IRC Tramp controlled VTX device.
-    * [`dshot.h` and `dshot.c` -- driver for DSHOT-300 ESC communication protocol.
+    * [`dps368.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/dps368.c) and  [`dps368.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/dps368.h) -- driver for a DPS368 barometer.
+    * [`mpu6500.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/mpu6500.c) and [`mpu6500.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/mpu6500.h) -- I2C driver for mpu6050 and mpu6500 IMUs (accelerometer + gyroscope).
+    * [`qmc5883l.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/qmc5883l.c) and [`qmc5883l.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/qmc5883l.h) -- driver for an QMC5883L magnetometer.
+    * [`icm42688.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/icm42688.c) and [icm42688.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/icm42688.h) -- driver for an icm42688 IMU (accelerometer + gyroscope).
+    * [`m10.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/m10.c) and [`m10.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/m10.h) -- driver for a M10 GNSS module.
+    * [`w25.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/w25.c) and [`w25.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/w25.h) -- driver for a w25q SPI flash.
+    * [`irc.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/irc.c) and [`irc.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/irc.h) -- driver for an IRC Tramp controlled VTX device.
+    * [`dshot.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/dshot.h) and [`dshot.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/dshot.c) -- driver for DSHOT-300 ESC communication protocol.
 
 * `main.c` -- all routines related to flight control.
 * `global.h` -- global values used in many places in source code.
