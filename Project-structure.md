@@ -51,7 +51,6 @@ Project structure
     * [`dshot.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/dshot.h) and [`dshot.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/dshot.c) -- driver for DSHOT-300 ESC communication protocol.
 
 * [`main.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/main.c) -- all routines related to flight control.
-* [`global.h`]() -- global values used in many places in source code.
 * [`util.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/util.c) and [util.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/util.h) -- common utility functions that can be used in more than one source file.
 * [`dsp.c`](github.com/PinkFluffyUnic0rn/stm32flight/blob/main/dsp.c) and [`dsp.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/dsp.h) -- functions for PID control and data filtering like low-pass filtering and complimentary filtering.
 * [`command.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/command.c) and [`command.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/command.h) -- configuration and informational commands processing API.
