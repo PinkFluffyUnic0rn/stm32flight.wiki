@@ -3,6 +3,8 @@ FC configuration commands
 
 Debug and configuration is performed through AP named `copter` created by this UAV. Listed commands should be sent using UDP/IP to address `192.168.3.1`.
 
+## Commands
+
  * `r` -- turn off motors
 
  * `flash (write|read) {N}` -- write/read settings into/from MCU's internal flash slot '{N}'.
@@ -20,6 +22,8 @@ Debug and configuration is performed through AP named `copter` created by this U
     * `ctrl` -- eLRS remote configuration values.
     * `filter` -- complimentary and LPF filters configuration values.
     * `irc` -- IRC device data.
+
+## Settings
 
  * `log set {l}` -- set log length to `{l}` records and if `{l}` greater than `0` start logging. If `{l}` is `0`, stop logging.
  * `log rget {b} {e}` -- get log records whose number starts from `{b}` and end with `{e} - 1`.
