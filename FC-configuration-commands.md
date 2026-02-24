@@ -34,9 +34,6 @@ Debug and configuration is performed through AP named `copter` created by this U
 
 ## Settings
 
- * `log freq {val}` -- set log frequency.
- * `log record size {val}` -- set log record size.
- * `log {N} {name}` -- set '{N}'-th log field to value named '{name}'.
  * `pid (tilt|yaw) mode (single/double)` -- switch to single/double PID loop mode for tilt/yaw.
  * `pid (tilt|stilt|yaw|syaw|throttle/climbrate/altitude) (p|i|d) {val}` -- set PID controller values:
     * `tilt` -- tilt PID controler P/I/D value.
@@ -51,12 +48,16 @@ Debug and configuration is performed through AP named `copter` created by this U
     * `yaw` -- filter that mixing gyroscope and magnetometer data to get yaw value.
     * `climb rate` -- filter that mixing acceleromter interated data and barometer data to get climb speed value.
     * `altitude` -- filter that mixing climb rate value and barometer data to get altitude value.
- * `lpf (gyro/accel/d/climb) {val}` -- set low-pass filter's time constant for gyroscope/accelerometer/d/vertical acceleration.
+ * `lpf (gyro/accel/mag/d/vaccel {val}` -- set low-pass filter's time constant for gyroscope/accelerometer/magnetometer/D-term/vertical acceleration.
  * `adj (rollthrust/pitchthrust) {val}` -- adjust motors thrust.
  * `adj (roll|pitch|yaw) {val}` -- set offset for roll/pitch/yaw (only for dual PID loop mode).
- * `adj acc (x|y|z) {val}` -- set x/y/z offset for acceleromter
+ * `adj acc (x|y|z) {val}` -- set x/y/z/ offset for accelerometer
+ * `adj acc (xtscale/ytscale/ztscale) {val}` -- set x/y/z/ thermal relative scaling for accelerometer
  * `adj gyro (x|y|z) {val}` -- set x/y/z offset for gyroscope
- * `adj mag (x0|y0|z0|xscale|yscale|zscale|decl) {val}` -- set x/y/z offset, x/y/z scale or magnetic declination for magnetometer 
+ * `adj mag (x0|y0|z0) {val}` -- set x/y/z offset for magnetometer 
+ * `adj mag (xscale|yscale|zscale) {val}` -- set x/y/z scale for magnetometer 
+ * `adj mag (xthscale|ythscale|zthscale) {val}` -- set x/y/z thrust relative scaling for magnetometer 
+ * `adj mag decl {val}` -- set magnetic declination for magnetometer 
  * `adj curr (offset|scale) {val}` -- set current meter offset/scale value.
  * `adj althold hover {val}` -- set hover throttle.
  * `ctrl (roll|pitch) {val}` -- set maximum roll/pitch tilt value in radians.
@@ -65,6 +66,12 @@ Debug and configuration is performed through AP named `copter` created by this U
  * `ctrl accel {val}` -- set maximum acceleration for throttle loop.
  * `ctrl climbrate {val}` -- set maximum climb rate in m/s.
  * `ctrl altmax {val}` -- set maximum altitude in meters.
+ * `irc (power|frequency)` -- set IRC VTX device power/frequency.
+ * `motor (lt|lb|rb|rt) (val)` -- set left-top/left-bottom/right-bottom/right-top motor output channel index.
+ * `log freq {val}` -- set log frequency.
+ * `log record size {val}` -- set log record size.
+ * `log {N} {name}` -- set '{N}'-th log field to value named '{name}'.
+
 
 Log format
 ==========
