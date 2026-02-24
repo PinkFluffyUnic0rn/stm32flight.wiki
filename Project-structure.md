@@ -61,6 +61,7 @@ Project structure
 * [`crc.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/crc.h) -- CRC-8 and CRC-16 implementation.
 * [`Doxyfile`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/Doxyfile) -- Doxygen configuration.
 * [`Makefile`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/Makefile) -- makefile for STM32 code.
+* [`mcudef.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/mcudef.h) -- include file to choose proper defines for MCU.
 
 * [`uavconf`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/uavconf) -- configuration tool that works through wi-fi AP created by flight controller using UDP protocol.
     * [`term`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/uavconf/term) -- terminal configuration tool.
