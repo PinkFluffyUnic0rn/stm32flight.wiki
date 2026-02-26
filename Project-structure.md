@@ -55,7 +55,7 @@ Project structure
 * [`dsp.c`](github.com/PinkFluffyUnic0rn/stm32flight/blob/main/dsp.c) and [`dsp.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/dsp.h) -- functions for PID control and data filtering like low-pass filtering and complimentary filtering.
 * [`command.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/command.c) and [`command.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/command.h) -- configuration and informational commands processing API.
 * [`timev.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/timev.c) and [`timev.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/timev.h) -- periodic event processing API.
-* [`settings.c`][(](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/settings.c)) and [`settings.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/settings.h) -- functions for read and write setting stored in MCU's internal flash.
+* [`settings.c`][(https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/settings.c) and [`settings.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/settings.h) -- functions for read and write setting stored in MCU's internal flash.
 * [`runvals.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/runvals.c) and [`runvals.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/runvals.h)-- global values used when UAV is running.
 * [`log.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/log.c) and [`log.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/log.h) -- functions for work with flight log stored in external flash device.
 * [`crc.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/crc.h) -- CRC-8 and CRC-16 implementation.
