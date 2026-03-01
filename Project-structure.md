@@ -66,7 +66,7 @@ Project structure
 * [`uavconf`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/uavconf) -- configuration tool that works through wi-fi AP created by flight controller using UDP protocol.
     * [`term`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/uavconf/term) -- terminal configuration tool.
         * [`main.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/term/main.c) -- terminal tool source file.
-        * [`Makefile](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/term/Makefile) -- makefile for terminal tool.
+        * [`Makefile`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/term/Makefile) -- makefile for terminal tool.
     * [`gui`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/uavconf/gui) -- gui configuration tool:
         * [`main.cpp`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/gui/main.cpp) -- entry point for GUI configuration tool.
         * [`mainwidget.cpp`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/gui/mainwidget.cpp) -- implementation for Qt5 related functions.
