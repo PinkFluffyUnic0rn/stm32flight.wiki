@@ -75,9 +75,9 @@ Project structure
 
 * [`wifi2spi`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/wifi2spi) -- firmware for ESP8266/ESP8285 that creates WI-FI AP and then reads/writes data from SPI and translates it into WI-FI UDP packets.
     * [`main`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/wifi2spi/main) -- main and only module in this firmware project.
-            * [`CMakeLists.txt`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/wifi2spi/main/CMakeLists.txt) -- CMake file of this module.
-            * [`component.mk`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/wifi2spi/main/component.mk) -- component definitions for this module.
-            * [`wifi2spi.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/wifi2spi/main/component.mk) -- firmware code entry point and only source file.
+        * [`CMakeLists.txt`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/wifi2spi/main/CMakeLists.txt) -- CMake file of this module.
+        * [`component.mk`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/wifi2spi/main/component.mk) -- component definitions for this module.
+        * [`wifi2spi.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/wifi2spi/main/component.mk) -- firmware code entry point and only source file.
     * [`CMakeLists.txt`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/wifi2spi/CMakeLists.txt) -- CMake file of this ESP8266 firmware project.
     * [`Makefile`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/wifi2spi/Makefile) -- Makefile of this ESP8266 firmware project.
 
