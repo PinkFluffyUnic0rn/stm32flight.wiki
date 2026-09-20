@@ -30,28 +30,34 @@ Project structure
         * [`pcb.kicad_pcb`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/pcb/H7/pcb.kicad_pcb) -- board pcb project
         * [`componentvalues.txt`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/pcb/H7/componentvalues.txt) -- values for all components on board. 
 
-* [`additional`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/additional) -- additional files
+* [`cad`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/cad) -- CAD files
     * [`frame.dxf`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/additional/frame.dxf) -- quadcopter frame outline.
+    * [`canopy.FCStd`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/cad/canopy.FCStd) -- canopy 3D model.
+    * [`vtx_mount.FCStd`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/cad/vtx_mount.FCStd) -- VTX mount plate 3D model.
 
 * [`devices`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/devices) -- drivers for devices used by the flight controller:
     * [`device.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/device.h) -- main interface for a character device. Used by almost all devices in devices directory.
+    * [`sensor.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/sensor.h) -- common output structures for sensors. Used by almost all sensors in devices directory.
     * [`uartconf.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/uartconf.c) and [`uartconf.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/uartconf.h) -- driver that receives and sends data through one of UART's used for configuration and debugging.
-    * [`bmp280.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/bmp280.c) and [`bmp280.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/bmp280.h) -- driver for a bmp280 barometer (currenty unused).
+    * [`bmp280.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/bmp280.c) and [`bmp280.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/bmp280.h) -- driver for a bmp280 barometer (unused).
     * [`crsf.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/crsf.c) and [`crsf.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/crsf.h) -- driver for the CRSF protocol used by a ERLS receiver to interract with the main MCU through UART.
     * [`esp8266.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/esp8266.c) and [`esp8266.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/esp8266.h) -- driver used to exchange data with esp8285 through SPI.
-    * [`hmc5883l.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/hmc5883l.c) and [`hmc5883l.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/hmc5883l.h) -- driver for an HMC5883L magnetometer (currently unused).
-    * [`hp206c.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/hp206c.c) and  [`hp206c.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/hp206c.h) -- driver for a HP206C barometer.
+    * [`hmc5883l.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/hmc5883l.c) and [`hmc5883l.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/hmc5883l.h) -- driver for an HMC5883L magnetometer (unused).
+    * [`hp206c.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/hp206c.c) and  [`hp206c.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/hp206c.h) -- driver for a HP206C barometer (unused).
     * [`dps368.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/dps368.c) and  [`dps368.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/dps368.h) -- driver for a DPS368 barometer.
-    * [`mpu6500.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/mpu6500.c) and [`mpu6500.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/mpu6500.h) -- I2C driver for mpu6050 and mpu6500 IMUs (accelerometer + gyroscope).
-    * [`qmc5883l.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/qmc5883l.c) and [`qmc5883l.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/qmc5883l.h) -- driver for an QMC5883L magnetometer.
-    * [`icm42688.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/icm42688.c) and [icm42688.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/icm42688.h) -- driver for an icm42688 IMU (accelerometer + gyroscope).
+    * [`mpu6500.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/mpu6500.c) and [`mpu6500.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/mpu6500.h) -- I2C driver for mpu6050 and mpu6500 IMUs (unused).
+    * [`qmc5883l.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/qmc5883l.c) and [`qmc5883l.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/qmc5883l.h) -- driver for an QMC5883L magnetometer (unused).
+    * [`icm42688.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/icm42688.c) and [icm42688.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/icm42688.h) -- driver for an icm42688 IMU (unused).
     * [`m10.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/m10.c) and [`m10.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/m10.h) -- driver for a M10 GNSS module.
     * [`w25.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/w25.c) and [`w25.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/w25.h) -- driver for a w25q SPI flash.
     * [`irc.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/irc.c) and [`irc.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/irc.h) -- driver for an IRC Tramp controlled VTX device.
+    * [`lis3mdl.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/lis3mdl.c) and [`lis3mdl.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/lis3mdl.h) -- driver for an LIS3MDL magnetometer.
+    * [`mmc5983ma.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/mmc5983ma.c) and [`mmc5983ma.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/mmc5983ma.h) -- driver for an MMC5983MA magnetometer.
+    * [`msp.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/msp.c) and [`msp.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/msp.h) -- driver for an VTX device overlay controlled by MSP protocol.
     * [`dshot.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/dshot.h) and [`dshot.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/devices/dshot.c) -- driver for DSHOT-300 ESC communication protocol.
 
 * [`main.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/main.c) -- all routines related to flight control.
-* [`util.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/util.c) and [util.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/util.h) -- common utility functions that can be used in more than one source file.
+* [`util.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/util.c) and [`util.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/util.h) -- common utility functions that can be used in more than one source file.
 * [`dsp.c`](github.com/PinkFluffyUnic0rn/stm32flight/blob/main/dsp.c) and [`dsp.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/dsp.h) -- functions for PID control and data filtering like low-pass filtering and complimentary filtering.
 * [`command.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/command.c) and [`command.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/command.h) -- configuration and informational commands processing API.
 * [`timev.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/timev.c) and [`timev.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/timev.h) -- periodic event processing API.
