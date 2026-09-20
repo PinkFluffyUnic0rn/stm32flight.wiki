@@ -65,11 +65,11 @@ Project structure
         * [`mainwidget.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/gui/mainwidget.h) -- headers for Qt5 related functions.
         * [`uavconf.c`]() and [`uavconf.h`]() -- API for UDP interaction with UAV.
         * [`uavconf_gui.pro`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/gui/uavconf_gui.pro) -- QT5 project for GUI tool.
+    * [`plots`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/uavconf/plots) -- scripts for flight log processing.
     * [`term`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/uavconf/term) -- terminal configuration tool.
         * [`main.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/term/main.c) -- terminal tool source file.
         * [`Makefile`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/term/Makefile) -- makefile for terminal tool.
     * [`uavconf_droid`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/uavconf/uavconf_droid) -- project for andriod gui compilation.
-    * [`plots`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/uavconf/plots) -- scripts for flight log processing.
     * [`values_2s.txt`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/values_2s.txt) -- settings values for quadcopter with 2s battery.
     * [`values_4s.txt`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/values_4s.txt) -- settings values for quadcopter with 4s battery.
 
