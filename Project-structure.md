@@ -73,7 +73,7 @@ Project structure
     * [`values_2s.txt`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/values_2s.txt) -- settings values for quadcopter with 2s battery.
     * [`values_4s.txt`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/uavconf/values_4s.txt) -- settings values for quadcopter with 4s battery.
 
-* [`wifi2spi`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/wifi2spi) -- firmware for ESP8266/ESP8285 that creates WI-FI AP and then reads/writes data from SPI and translates it into WI-FI UDP packets.
+* [`wifi2spi`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/wifi2spi) -- firmware for ESP8266/ESP8285 that creates Wi-Fi AP and then reads/writes data from SPI and translates it into Wi-Fi UDP packets.
     * [`main`](https://github.com/PinkFluffyUnic0rn/stm32flight/tree/main/wifi2spi/main) -- main and only module in this firmware project.
         * [`CMakeLists.txt`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/wifi2spi/main/CMakeLists.txt) -- CMake file of this module.
         * [`component.mk`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/wifi2spi/main/component.mk) -- component definitions for this module.
