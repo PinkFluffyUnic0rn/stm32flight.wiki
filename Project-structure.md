@@ -58,6 +58,8 @@ Project structure
 
 * [`main.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/main.c) -- all routines related to flight control.
 * [`periphdef.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/periphdef.h) -- dummy header to set hardware definitions for chosen board.
+* [`periphconf.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/periphconf.h) -- common global variables and interface for STM32 periphereal configuration code.
+* [`periphstruct.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/periphstruct.h) -- common structures for board configuration.
 * [`util.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/util.c) and [`util.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/util.h) -- common utility functions that can be used in more than one source file.
 * [`dsp.c`](github.com/PinkFluffyUnic0rn/stm32flight/blob/main/dsp.c) and [`dsp.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/dsp.h) -- functions for PID control and data filtering like low-pass filtering and complimentary filtering.
 * [`command.c`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/command.c) and [`command.h`](https://github.com/PinkFluffyUnic0rn/stm32flight/blob/main/command.h) -- configuration and informational commands processing API.
