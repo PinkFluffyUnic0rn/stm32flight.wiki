@@ -11,7 +11,7 @@ Debug and configuration is performed through AP named `copter` created by this U
 
  * `system esp (flash|run)` -- set onboard Wi-Fi chip to programming/run mode.
  
- * `info (mpu | qmc | hp | | dev | values | pid | gnss | ctrl | filter)` -- get various values and infomation:
+ * `info (imu | mag | baro | | dev | values | pid | gnss | ctrl | filter | irc)` -- get various values and infomation:
     * `imu` -- IMU data.
     * `mag` -- magnetometer data.
     * `baro` -- barometer data.
